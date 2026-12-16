@@ -1,0 +1,913 @@
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>맹호수학 | 고려대 출신 1:1 맞춤형 중·고등 수학 전문 과외</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Pretendard & Noto Sans KR Web Fonts -->
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Pretendard', 'Noto Sans KR', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              900: '#09172B',
+              800: '#0F2543',
+              700: '#193763',
+              100: '#EBF1F8',
+              50: '#F5F8FC',
+            },
+            mint: {
+              600: '#059669',
+              500: '#10B981',
+              100: '#D1FAE5',
+              50: '#ECFDF5',
+            },
+            gold: {
+              500: '#D97706',
+              400: '#F59E0B',
+              100: '#FEF3C7',
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-white text-slate-800 font-sans antialiased selection:bg-mint-100 selection:text-navy-800">
+
+  <!-- =========================================================
+       1. STICKY TOP NAVIGATION
+  ========================================================= -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-xs">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between">
+      <!-- Brand Emblem & Logo -->
+      <a href="#" class="flex items-center gap-2.5 group">
+        <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl overflow-hidden bg-[#16365C] border border-slate-200/80 flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
+          <!-- Uploaded Maengho Math Square Tiger Emblem Image -->
+          <img
+            src="logo.png"
+            alt="맹호수학 호랑이 로고"
+            onerror="this.onerror=null;this.src='https://placehold.co/96x96/0F2543/F59E0B?text=%EB%A7%B9%ED%98%B8';"
+            class="w-full h-full object-contain"
+          />
+        </div>
+        <div>
+          <span class="text-xl sm:text-2xl font-extrabold tracking-tight text-navy-800 block leading-none">맹호수학</span>
+          <span class="text-[11px] font-semibold text-mint-600 tracking-tight block mt-0.5">고려대 1:1 맞춤 과외</span>
+        </div>
+      </a>
+
+      <!-- Desktop Jump Links -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-600">
+        <a href="#strengths" class="hover:text-navy-800 transition-colors">수업 강점</a>
+        <a href="#curriculum" class="hover:text-navy-800 transition-colors">2시간 커리큘럼</a>
+        <a href="#logistics" class="hover:text-navy-800 transition-colors">수업 안내</a>
+        <a href="#consultation" class="hover:text-navy-800 transition-colors">시범수업 신청</a>
+      </nav>
+
+      <!-- CTA Button (KakaoTalk Open Chat Direct Link) -->
+      <div class="flex items-center gap-2">
+        <a href="https://open.kakao.com/o/sQEKGH1i" target="_blank" rel="noopener noreferrer"
+          class="inline-flex items-center justify-center px-4 py-2.5 sm:px-5 sm:py-2.5 rounded-xl bg-[#FEE500] hover:bg-[#FDD800] text-[#191919] text-xs sm:text-sm font-extrabold shadow-sm transition-all active:scale-95">
+          <svg class="w-4 h-4 mr-1.5 shrink-0" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 3C6.48 3 2 6.58 2 11c0 2.83 1.85 5.31 4.64 6.72-.16.58-.59 2.13-.68 2.46-.11.41.15.41.32.3.13-.09 2.09-1.42 2.94-2 .58.08 1.18.12 1.78.12 5.52 0 10-3.58 10-8s-4.48-8-10-8z"/>
+          </svg>
+          <span>카톡 1:1 바로 상담</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       2. HERO SECTION
+  ========================================================= -->
+  <section class="relative overflow-hidden bg-gradient-to-b from-navy-50 via-white to-white pt-10 pb-16 sm:pt-16 sm:pb-24 border-b border-slate-100">
+    <!-- Subtle Decorative Background Shapes -->
+    <div class="absolute top-0 right-0 -translate-y-12 translate-x-12 w-72 h-72 bg-mint-100/50 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute bottom-0 left-0 translate-y-12 -translate-x-12 w-80 h-80 bg-navy-100/60 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        
+        <!-- Left Copy Column -->
+        <div class="lg:col-span-7 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-mint-50 border border-mint-500/30 text-mint-600 text-xs sm:text-sm font-bold mb-6">
+            <span class="w-2 h-2 rounded-full bg-mint-500 animate-pulse"></span>
+            <span>고려대학교 출신 튜터 · 중·고등 내신 및 수능 집중 관리</span>
+          </div>
+
+          <h1 class="text-3xl sm:text-4xl lg:text-[42px] font-extrabold text-navy-800 leading-[1.28] tracking-tight mb-5">
+            진도만 따라가는 대형 학원,<br class="hidden sm:inline" />
+            우리 아이에게도 맞을까요?<br />
+            <span class="text-mint-600 underline decoration-mint-500/30 decoration-4 underline-offset-4">오직 한 학생을 위한 1대1 맞춤형 과외</span>, 맹호수학
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-600 leading-relaxed mb-8 max-w-2xl mx-auto lg:mx-0">
+            중학교 전교 100등에서 고등학교 전교 5등, 그리고 <strong class="text-navy-800 font-bold">고려대학교 합격</strong>까지 직접 성적을 뒤집어 본 경험. 기초가 없는 <strong class="text-navy-800 font-bold">노베이스 학생을 이끌어 좋은 성적을 만들어낸 실전 노하우</strong>로 아이의 수학 자신감을 끝까지 책임집니다.
+          </p>
+
+          <!-- Key Trust Badges -->
+          <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2.5 sm:gap-3 mb-9">
+            <span class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm font-bold text-navy-800 shadow-2xs flex items-center gap-1.5">
+              <span class="text-mint-500">✔</span> 노베이스 성적 역전 지도 경험
+            </span>
+            <span class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm font-bold text-navy-800 shadow-2xs flex items-center gap-1.5">
+              <span class="text-mint-500">✔</span> 주 2회 · 회당 2시간 집중 수업
+            </span>
+            <span class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm font-bold text-navy-800 shadow-2xs flex items-center gap-1.5">
+              <span class="text-mint-500">✔</span> 수업 외 카톡 수시 질의응답
+            </span>
+          </div>
+
+          <!-- Primary & Secondary Actions -->
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5">
+            <a href="https://open.kakao.com/o/sQEKGH1i" target="_blank" rel="noopener noreferrer"
+              class="w-full sm:w-auto px-7 py-4 rounded-2xl bg-[#FEE500] hover:bg-[#FDD800] text-[#191919] font-extrabold text-base shadow-lg shadow-amber-500/15 transition-all flex items-center justify-center gap-2">
+              <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 3C6.48 3 2 6.58 2 11c0 2.83 1.85 5.31 4.64 6.72-.16.58-.59 2.13-.68 2.46-.11.41.15.41.32.3.13-.09 2.09-1.42 2.94-2 .58.08 1.18.12 1.78.12 5.52 0 10-3.58 10-8s-4.48-8-10-8z"/>
+              </svg>
+              <span>카카오톡 오픈채팅 바로 상담하기</span>
+            </a>
+            <a href="#consultation" class="w-full sm:w-auto px-6 py-4 rounded-2xl bg-navy-800 hover:bg-navy-700 text-white font-bold text-base transition-colors flex items-center justify-center">
+              신청서 양식 작성하기
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Visual Track Record Card -->
+        <div class="lg:col-span-5">
+          <div class="bg-white rounded-3xl border border-slate-200/90 shadow-xl shadow-slate-200/50 p-6 sm:p-8 relative">
+            <div class="flex items-center justify-between pb-5 mb-6 border-b border-slate-100">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-mint-600 block">PROVEN TRACK RECORD</span>
+                <h2 class="text-lg sm:text-xl font-extrabold text-navy-800 mt-0.5">경험으로 증명된 성적 역전 스토리</h2>
+              </div>
+            </div>
+
+            <!-- Turnaround Trajectory Visualization -->
+            <div class="space-y-4 mb-6">
+              <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/70 flex items-center justify-between">
+                <div>
+                  <span class="text-xs font-semibold text-slate-500 block">튜터 본인의 실제 경험</span>
+                  <span class="text-sm sm:text-base font-extrabold text-navy-800">중학교 100등 → 고교 전교 5등</span>
+                </div>
+                <span class="px-3 py-1 rounded-lg bg-navy-800 text-white text-xs font-bold">고려대 합격</span>
+              </div>
+
+              <!-- Animated Ascending Arrow -->
+              <div class="flex justify-center">
+                <div class="w-8 h-8 rounded-full bg-mint-50 text-mint-600 flex items-center justify-center border border-mint-500/20">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+                  </svg>
+                </div>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-mint-50/80 border border-mint-500/30">
+                <div class="flex items-center justify-between mb-1.5">
+                  <span class="text-xs font-bold text-mint-600">실제 학생 지도 성과</span>
+                  <span class="px-2.5 py-0.5 rounded-md bg-mint-500 text-white text-[11px] font-bold">노베이스 역전 사례</span>
+                </div>
+                <p class="text-sm sm:text-base font-extrabold text-navy-800 leading-snug">
+                  “기초 개념조차 막막했던 노베이스 학생을 단계별로 이끌어 상위권 성적 달성!”
+                </p>
+                <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">
+                  성적이 왜 안 오르는지, 어디서 막히는지 직접 겪어봤기에 학생 눈높이에 맞춘 현실적인 공부 루틴을 설계합니다.
+                </p>
+              </div>
+            </div>
+
+            <!-- Mini Bottom Summary -->
+            <div class="grid grid-cols-3 gap-2 pt-4 border-t border-slate-100 text-center">
+              <div class="p-2 rounded-xl bg-navy-50/70">
+                <span class="text-xs text-slate-500 block">수업 방식</span>
+                <strong class="text-sm font-extrabold text-navy-800">1:1 밀착 대면</strong>
+              </div>
+              <div class="p-2 rounded-xl bg-navy-50/70">
+                <span class="text-xs text-slate-500 block">수업 시간</span>
+                <strong class="text-sm font-extrabold text-navy-800">주 2회 · 2시간</strong>
+              </div>
+              <div class="p-2 rounded-xl bg-navy-50/70">
+                <span class="text-xs text-slate-500 block">상시 관리</span>
+                <strong class="text-sm font-extrabold text-mint-600">카톡 피드백</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       3. 4 CORE STRENGTHS (경험으로 증명하는 4가지 강점)
+  ========================================================= -->
+  <section id="strengths" class="py-16 sm:py-24 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <!-- Section Heading -->
+      <div class="text-center max-w-2xl mx-auto mb-12 sm:mb-16">
+        <span class="inline-block px-3 py-1 rounded-full bg-navy-100 text-navy-800 text-xs font-extrabold tracking-wide mb-3">
+          왜 맹호수학인가
+        </span>
+        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-navy-800 tracking-tight mb-4">
+          학부모와 학생이 먼저 찾는<br class="sm:hidden" /> <span class="text-mint-600">맹호수학의 4가지 확신</span>
+        </h2>
+        <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+          단순히 문제 풀이만 보여주는 과외가 아닙니다. 실제 경험에서 나온 밀착 관리 시스템으로 성적이 오를 수밖에 없는 환경을 만듭니다.
+        </p>
+      </div>
+
+      <!-- 4 Strength Cards Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
+        
+        <!-- Card 1 -->
+        <div class="group rounded-3xl border border-slate-200/90 bg-white p-6 sm:p-8 hover:border-mint-500/60 hover:shadow-xl hover:shadow-slate-200/40 transition-all">
+          <div class="flex items-start gap-4 sm:gap-5">
+            <div class="w-14 h-14 shrink-0 rounded-2xl bg-mint-50 border border-mint-500/20 text-mint-600 flex items-center justify-center group-hover:scale-105 transition-transform">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+              </svg>
+            </div>
+            <div>
+              <div class="flex flex-wrap items-center gap-2 mb-2">
+                <span class="px-2.5 py-0.5 rounded-md bg-mint-100 text-mint-600 text-xs font-bold">강점 01</span>
+                <span class="text-xs font-semibold text-slate-400">#노베이스_역전 #기초부터_탄탄히</span>
+              </div>
+              <h3 class="text-xl font-extrabold text-navy-800 mb-3">
+                노베이스 학생도 끌어올린 실전 역전 경험
+              </h3>
+              <p class="text-sm sm:text-base text-slate-600 leading-relaxed mb-4">
+                기초가 부족하고 수학에 겁을 먹은 노베이스 학생도 포기하지 않도록 단계별 눈높이 설명으로 이끌어 실제 좋은 성적을 만들어낸 경험이 있습니다.
+              </p>
+              <ul class="space-y-1.5 text-xs sm:text-sm font-medium text-navy-800 bg-slate-50 p-3.5 rounded-2xl">
+                <li class="flex items-center gap-2"><span class="text-mint-500 font-bold">•</span> 학생 현재 수준 및 구멍 난 단원 정밀 진단</li>
+                <li class="flex items-center gap-2"><span class="text-mint-500 font-bold">•</span> 무리한 선행 대신 성적이 오르는 단계별 맞춤 진도</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="group rounded-3xl border border-slate-200/90 bg-white p-6 sm:p-8 hover:border-mint-500/60 hover:shadow-xl hover:shadow-slate-200/40 transition-all">
+          <div class="flex items-start gap-4 sm:gap-5">
+            <div class="w-14 h-14 shrink-0 rounded-2xl bg-navy-50 border border-navy-200 text-navy-800 flex items-center justify-center group-hover:scale-105 transition-transform">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
+              </svg>
+            </div>
+            <div>
+              <div class="flex flex-wrap items-center gap-2 mb-2">
+                <span class="px-2.5 py-0.5 rounded-md bg-navy-100 text-navy-800 text-xs font-bold">강점 02</span>
+                <span class="text-xs font-semibold text-slate-400">#중학교100등_고교5등 #공부습관교정</span>
+              </div>
+              <h3 class="text-xl font-extrabold text-navy-800 mb-3">
+                직접 성적을 뒤집어 본 고려대 튜터의 노하우
+              </h3>
+              <p class="text-sm sm:text-base text-slate-600 leading-relaxed mb-4">
+                중학교 100등에서 고교 전교 5등, 고려대학교 합격까지 직접 성적을 올려봤기에 하위권·중위권 학생이 겪는 막막함과 공부 습관의 맹점을 정확히 짚어줍니다.
+              </p>
+              <ul class="space-y-1.5 text-xs sm:text-sm font-medium text-navy-800 bg-slate-50 p-3.5 rounded-2xl">
+                <li class="flex items-center gap-2"><span class="text-mint-500 font-bold">•</span> 단순 암기가 아닌 시험장에서 통하는 실전 사고 루틴</li>
+                <li class="flex items-center gap-2"><span class="text-mint-500 font-bold">•</span> 현실적인 동기부여와 주간 단위 자기주도 학습 습관 교정</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="group rounded-3xl border border-slate-200/90 bg-white p-6 sm:p-8 hover:border-mint-500/60 hover:shadow-xl hover:shadow-slate-200/40 transition-all">
+          <div class="flex items-start gap-4 sm:gap-5">
+            <div class="w-14 h-14 shrink-0 rounded-2xl bg-navy-50 border border-navy-200 text-navy-800 flex items-center justify-center group-hover:scale-105 transition-transform">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4" />
+              </svg>
+            </div>
+            <div>
+              <div class="flex flex-wrap items-center gap-2 mb-2">
+                <span class="px-2.5 py-0.5 rounded-md bg-navy-100 text-navy-800 text-xs font-bold">강점 03</span>
+                <span class="text-xs font-semibold text-slate-400">#완벽주의_오답케어 #혼자푸는힘</span>
+              </div>
+              <h3 class="text-xl font-extrabold text-navy-800 mb-3">
+                대충 넘어가지 않는 1:1 꼼꼼한 풀이·오답 케어
+              </h3>
+              <p class="text-sm sm:text-base text-slate-600 leading-relaxed mb-4">
+                선생님 풀이를 보고 ‘아, 이해됐어요’ 하고 넘어가는 공부는 시험장에서 무너집니다. 학생이 직접 백지에 설명하고 혼자 풀어낼 때까지 집요하게 점검합니다.
+              </p>
+              <ul class="space-y-1.5 text-xs sm:text-sm font-medium text-navy-800 bg-slate-50 p-3.5 rounded-2xl">
+                <li class="flex items-center gap-2"><span class="text-mint-500 font-bold">•</span> 조건 해석부터 첫 줄 식 세우기까지 문제 접근법 훈련</li>
+                <li class="flex items-center gap-2"><span class="text-mint-500 font-bold">•</span> 틀린 문항 유사 변형 문제로 약점 완전 차단</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="group rounded-3xl border border-slate-200/90 bg-white p-6 sm:p-8 hover:border-mint-500/60 hover:shadow-xl hover:shadow-slate-200/40 transition-all">
+          <div class="flex items-start gap-4 sm:gap-5">
+            <div class="w-14 h-14 shrink-0 rounded-2xl bg-mint-50 border border-mint-500/20 text-mint-600 flex items-center justify-center group-hover:scale-105 transition-transform">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+              </svg>
+            </div>
+            <div>
+              <div class="flex flex-wrap items-center gap-2 mb-2">
+                <span class="px-2.5 py-0.5 rounded-md bg-mint-100 text-mint-600 text-xs font-bold">강점 04</span>
+                <span class="text-xs font-semibold text-slate-400">#실시간_카톡피드백 #혼공관리</span>
+              </div>
+              <h3 class="text-xl font-extrabold text-navy-800 mb-3">
+                수업 밖에서도 이어지는 실시간 카톡 피드백
+              </h3>
+              <p class="text-sm sm:text-base text-slate-600 leading-relaxed mb-4">
+                주 2회 수업 시간에만 반짝 공부하지 않도록, 평일 혼자 숙제하거나 기출을 풀다 막히는 문제는 언제든 카톡으로 질문하고 풀이 첨삭을 받습니다.
+              </p>
+              <ul class="space-y-1.5 text-xs sm:text-sm font-medium text-navy-800 bg-slate-50 p-3.5 rounded-2xl">
+                <li class="flex items-center gap-2"><span class="text-mint-500 font-bold">•</span> 풀이 과정 사진 전송 시 막힌 지점 즉시 손글씨 첨삭</li>
+                <li class="flex items-center gap-2"><span class="text-mint-500 font-bold">•</span> 학부모님께 수업 진행도 및 학습 피드백 정기 공유</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       4. 2-HOUR STRUCTURED LESSON FLOW (주 2회 · 회당 2시간 몰입 커리큘럼)
+  ========================================================= -->
+  <section id="curriculum" class="py-16 sm:py-24 bg-navy-50/70 border-y border-slate-200/70">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-2xl mx-auto mb-10 sm:mb-12">
+        <span class="inline-block px-3 py-1 rounded-full bg-mint-100 text-mint-600 text-xs font-extrabold tracking-wide mb-3">
+          2시간 집중 커리큘럼
+        </span>
+        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-navy-800 tracking-tight mb-4">
+          빈틈없이 설계된 <span class="text-mint-600">맞춤형 대면 수업</span>
+        </h2>
+        <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+          학생의 현재 성적대와 목표에 따라 2시간정도의 수업을 진행합니다. 아래 탭을 눌러 수준별 맞춤 수업 구성을 확인해 보세요.
+        </p>
+      </div>
+
+      <!-- Interactive Level Tabs -->
+      <div class="flex flex-wrap justify-center gap-2.5 sm:gap-3 mb-10" role="tablist" aria-label="수준별 커리큘럼 선택">
+        <button type="button" onclick="selectLevel('nobase')" id="tab-nobase"
+          class="level-tab px-5 py-3 rounded-2xl text-sm font-extrabold transition-all bg-navy-800 text-white shadow-md">
+          🌱 노베이스 · 기초 확립반
+        </button>
+        <button type="button" onclick="selectLevel('middle')" id="tab-middle"
+          class="level-tab px-5 py-3 rounded-2xl text-sm font-extrabold transition-all bg-white text-slate-600 border border-slate-200 hover:border-navy-800">
+          🚀 중위권 도약 · 내신 집중반
+        </button>
+        <button type="button" onclick="selectLevel('top')" id="tab-top"
+          class="level-tab px-5 py-3 rounded-2xl text-sm font-extrabold transition-all bg-white text-slate-600 border border-slate-200 hover:border-navy-800">
+          🏆 상위권 · 고난도 돌파반
+        </button>
+      </div>
+
+      <!-- Dynamic Level Banner -->
+      <div id="level-summary-banner" class="bg-white rounded-3xl border border-slate-200 p-5 sm:p-6 mb-8 shadow-2xs flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <div>
+          <span id="level-badge" class="inline-block px-3 py-1 rounded-lg bg-mint-50 text-mint-600 text-xs font-extrabold mb-1.5">
+            추천 대상: 수학 기초가 부족하거나 개념 연결이 막막한 학생
+          </span>
+          <h3 id="level-title" class="text-lg sm:text-xl font-extrabold text-navy-800">
+            노베이스 · 기초 확립반: “수학의 뼈대를 다시 세우는 단계별 밀착 케어”
+          </h3>
+        </div>
+        <a href="#consultation" class="shrink-0 px-4 py-2.5 rounded-xl bg-mint-50 hover:bg-mint-100 text-mint-600 text-xs sm:text-sm font-extrabold transition-colors">
+          이 과정으로 상담 신청 →
+        </a>
+      </div>
+
+      <!-- 3-Part Timeline Cards (Part 1 + Part 2 + Plus) -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        
+        <!-- Part 1 -->
+        <div class="bg-white rounded-3xl border border-slate-200 p-6 sm:p-7 shadow-2xs flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 rounded-xl bg-navy-800 text-white text-xs font-extrabold">PART 1 · 60분</span>
+              <span class="text-xs font-bold text-slate-400">개념 & 원리 점검</span>
+            </div>
+            <h4 id="part1-heading" class="text-lg sm:text-xl font-extrabold text-navy-800 mb-3">
+              빈틈없는 핵심 개념 이해 & 백지 복습
+            </h4>
+            <p id="part1-desc" class="text-sm text-slate-600 leading-relaxed mb-5">
+              공식을 무작정 외우지 않고 왜 그런 식이 나오는지 직관적으로 이해시킨 뒤, 학생 입으로 직접 설명하게 하여 개념 구멍을 막습니다.
+            </p>
+          </div>
+          <div id="part1-points" class="bg-navy-50/80 rounded-2xl p-4 space-y-2 text-xs sm:text-sm font-semibold text-navy-800">
+            <div>✓ 이전 수업 복습 테스트 및 숙제 오답 점검</div>
+            <div>✓ 필수 기초 개념 도식화 및 직관적 원리 설명</div>
+          </div>
+        </div>
+
+        <!-- Part 2 -->
+        <div class="bg-white rounded-3xl border-2 border-mint-500/40 p-6 sm:p-7 shadow-md shadow-mint-500/5 flex flex-col justify-between relative">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 rounded-xl bg-mint-600 text-white text-xs font-extrabold">PART 2 · 60분</span>
+              <span class="text-xs font-bold text-mint-600">실전 문제 접근법</span>
+            </div>
+            <h4 id="part2-heading" class="text-lg sm:text-xl font-extrabold text-navy-800 mb-3">
+              혼자 푸는 힘 기르기 & 대표 유형 훈련
+            </h4>
+            <p id="part2-desc" class="text-sm text-slate-600 leading-relaxed mb-5">
+              문제에서 주어진 조건을 어떻게 해석하고 첫 줄을 시작해야 하는지 1:1로 교정하며, 스스로 끝까지 답을 내는 성공 경험을 쌓습니다.
+            </p>
+          </div>
+          <div id="part2-points" class="bg-mint-50/80 rounded-2xl p-4 space-y-2 text-xs sm:text-sm font-semibold text-navy-800">
+            <div>✓ 교과서·기본 유형서 핵심 문항 1:1 풀이 교정</div>
+            <div>✓ 혼자 풀 때 막히는 구간 즉시 코칭</div>
+          </div>
+        </div>
+
+        <!-- Plus (Out of Class) -->
+        <div class="bg-navy-800 text-white rounded-3xl p-6 sm:p-7 shadow-lg flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-3 py-1 rounded-xl bg-mint-500 text-navy-900 text-xs font-extrabold">PLUS · 수업 외 상시</span>
+              <span class="text-xs font-bold text-mint-300">밀착 사후 관리</span>
+            </div>
+            <h4 class="text-lg sm:text-xl font-extrabold text-white mb-3">
+              카톡·문자 수시 피드백 & 주간 학습 관리
+            </h4>
+            <p id="plus-desc" class="text-sm text-slate-300 leading-relaxed mb-5">
+              수업이 끝난 뒤에도 학습 흐름이 끊기지 않도록 개인별 맞춤 과제를 부여하고, 혼자 풀다 막히는 문제는 카톡으로 즉시 피드백합니다.
+            </p>
+          </div>
+          <div id="plus-points" class="bg-white/10 rounded-2xl p-4 space-y-2 text-xs sm:text-sm font-medium text-slate-100">
+            <div>✓ 24시간 카톡 질의응답 및 손글씨 풀이 첨삭</div>
+            <div>✓ 시험 기간 직전 보강 및 학교별 기출 대비</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       5. TUTORING SCHEDULE, AREA & LOGISTICS (수업 안내)
+  ========================================================= -->
+  <section id="logistics" class="py-16 sm:py-24 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="inline-block px-3 py-1 rounded-full bg-navy-100 text-navy-800 text-xs font-extrabold tracking-wide mb-3">
+          CLASS INFORMATION
+        </span>
+        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-navy-800 tracking-tight mb-3">
+          수업 진행 및 지역 안내
+        </h2>
+        <p class="text-sm sm:text-base text-slate-600">
+          학생의 학업 일정과 시험 기간에 맞춰 유연하게 조율 가능합니다.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+        <!-- Info 1 -->
+        <div class="rounded-3xl bg-slate-50 border border-slate-200/80 p-6">
+          <div class="w-11 h-11 rounded-2xl bg-navy-800 text-white flex items-center justify-center mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+            </svg>
+          </div>
+          <span class="text-xs font-bold text-mint-600 block mb-1">수업 대상 및 형태</span>
+          <h3 class="text-lg font-extrabold text-navy-800 mb-2">중·고등 전 학년 1:1 대면</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            중등 수학 기초·심화부터 고등 내신 및 수능 집중 관리까지 학생 1명만을 위한 1:1 방문/대면 과외로 진행됩니다.
+          </p>
+        </div>
+
+        <!-- Info 2 -->
+        <div class="rounded-3xl bg-slate-50 border border-slate-200/80 p-6">
+          <div class="w-11 h-11 rounded-2xl bg-navy-800 text-white flex items-center justify-center mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <span class="text-xs font-bold text-mint-600 block mb-1">수업 구성</span>
+          <h3 class="text-lg font-extrabold text-navy-800 mb-2">주 2회 · 회당 2시간</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            주 2회(회당 2시간) 기준이며, 시험 기간 집중 보강이나 학생 일정에 따라 횟수·시간 유동 조율이 가능합니다.
+          </p>
+        </div>
+
+        <!-- Info 3 -->
+        <div class="rounded-3xl bg-slate-50 border border-slate-200/80 p-6">
+          <div class="w-11 h-11 rounded-2xl bg-navy-800 text-white flex items-center justify-center mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+            </svg>
+          </div>
+          <span class="text-xs font-bold text-mint-600 block mb-1">수업 가능 지역</span>
+          <h3 class="text-lg font-extrabold text-navy-800 mb-2">서울 지역 (고려대 인근)</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            성북구 등 고려대학교 인근 출발 대중교통 30~40분 이내 서울 주요 지역 방문 수업 가능합니다.
+          </p>
+        </div>
+
+        <!-- Info 4 -->
+        <div class="rounded-3xl bg-slate-50 border border-slate-200/80 p-6">
+          <div class="w-11 h-11 rounded-2xl bg-navy-800 text-white flex items-center justify-center mb-4">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+            </svg>
+          </div>
+          <span class="text-xs font-bold text-mint-600 block mb-1">수업 가능 시간</span>
+          <h3 class="text-lg font-extrabold text-navy-800 mb-2">평일 오후 5시 이후 / 주말 24시간</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            학기 중 평일 오후 5시 이후 수업 가능하며, 주말 및 방학 기간에는 종일 시간 조율이 가능합니다.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       6. INTERACTIVE CONSULTATION / TRIAL LESSON REQUEST FORM
+  ========================================================= -->
+  <section id="consultation" class="py-16 sm:py-24 bg-gradient-to-b from-navy-900 to-navy-800 text-white">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-mint-500/20 text-mint-300 text-xs font-extrabold tracking-wide mb-3 border border-mint-400/30">
+          1:1 TRIAL CLASS
+        </span>
+        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight mb-4">
+          1:1 심층 취약점 진단 및 시범수업 신청
+        </h2>
+        <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+          아이의 현재 학년과 고민을 간단히 선택해 주세요. <strong class="text-white">카톡/문자 상담용 신청서 카드</strong>를 자동으로 만들어 드립니다.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        
+        <!-- Form Column -->
+        <div class="lg:col-span-7 bg-white text-slate-800 rounded-3xl p-6 sm:p-8 shadow-2xl">
+          <form id="consultForm" class="space-y-6" onsubmit="handleFormSubmit(event)">
+            
+            <!-- Step 1: Student Grade -->
+            <div>
+              <label class="block text-sm font-extrabold text-navy-800 mb-2.5">1. 학생 학년 선택</label>
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+                <label class="cursor-pointer">
+                  <input type="radio" name="grade" value="중학생" class="peer sr-only" onchange="updateSummaryPreview()" />
+                  <div class="py-2.5 px-3 text-center rounded-xl border border-slate-200 text-sm font-bold text-slate-600 peer-checked:bg-navy-800 peer-checked:text-white peer-checked:border-navy-800 transition-all">
+                    중학생
+                  </div>
+                </label>
+                <label class="cursor-pointer">
+                  <input type="radio" name="grade" value="고등학교 1학년" class="peer sr-only" onchange="updateSummaryPreview()" />
+                  <div class="py-2.5 px-3 text-center rounded-xl border border-slate-200 text-sm font-bold text-slate-600 peer-checked:bg-navy-800 peer-checked:text-white peer-checked:border-navy-800 transition-all">
+                    고1
+                  </div>
+                </label>
+                <label class="cursor-pointer">
+                  <input type="radio" name="grade" value="고등학교 2학년" class="peer sr-only" checked onchange="updateSummaryPreview()" />
+                  <div class="py-2.5 px-3 text-center rounded-xl border border-slate-200 text-sm font-bold text-slate-600 peer-checked:bg-navy-800 peer-checked:text-white peer-checked:border-navy-800 transition-all">
+                    고2
+                  </div>
+                </label>
+                <label class="cursor-pointer">
+                  <input type="radio" name="grade" value="고3 · N수생" class="peer sr-only" onchange="updateSummaryPreview()" />
+                  <div class="py-2.5 px-3 text-center rounded-xl border border-slate-200 text-sm font-bold text-slate-600 peer-checked:bg-navy-800 peer-checked:text-white peer-checked:border-navy-800 transition-all">
+                    고3 · N수
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <!-- Step 2: Current Math Level -->
+            <div>
+              <label class="block text-sm font-extrabold text-navy-800 mb-2.5">2. 현재 수학 학습 상태</label>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                <label class="cursor-pointer">
+                  <input type="radio" name="level" value="노베이스 · 기초 개념부터 차근차근 필요" class="peer sr-only" checked onchange="updateSummaryPreview()" />
+                  <div class="p-3 rounded-xl border border-slate-200 text-xs sm:text-sm font-bold text-slate-700 peer-checked:bg-mint-50 peer-checked:border-mint-500 peer-checked:text-navy-800 transition-all">
+                    🌱 노베이스 · 기초 개념 확립 필요
+                  </div>
+                </label>
+                <label class="cursor-pointer">
+                  <input type="radio" name="level" value="중하위권 · 기본 유형은 푸나 응용이 막힘" class="peer sr-only" onchange="updateSummaryPreview()" />
+                  <div class="p-3 rounded-xl border border-slate-200 text-xs sm:text-sm font-bold text-slate-700 peer-checked:bg-mint-50 peer-checked:border-mint-500 peer-checked:text-navy-800 transition-all">
+                    📘 중하위권 · 응용·서술형 접근 어려움
+                  </div>
+                </label>
+                <label class="cursor-pointer">
+                  <input type="radio" name="level" value="중상위권 · 내신 1~2등급 도약 희망" class="peer sr-only" onchange="updateSummaryPreview()" />
+                  <div class="p-3 rounded-xl border border-slate-200 text-xs sm:text-sm font-bold text-slate-700 peer-checked:bg-mint-50 peer-checked:border-mint-500 peer-checked:text-navy-800 transition-all">
+                    🚀 중상위권 · 내신 등급 상승 목표
+                  </div>
+                </label>
+                <label class="cursor-pointer">
+                  <input type="radio" name="level" value="상위권 · 고난도 킬러 문항 집중 대비" class="peer sr-only" onchange="updateSummaryPreview()" />
+                  <div class="p-3 rounded-xl border border-slate-200 text-xs sm:text-sm font-bold text-slate-700 peer-checked:bg-mint-50 peer-checked:border-mint-500 peer-checked:text-navy-800 transition-all">
+                    🏆 상위권 · 킬러 문항 & 수능 대비
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <!-- Step 3: Preferred Schedule & Region -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="regionInput" class="block text-sm font-extrabold text-navy-800 mb-1.5">3. 거주 지역 (동/역 인근)</label>
+                <input type="text" id="regionInput" placeholder="예: 성북구 안암동 / 성신여대입구역"
+                  oninput="updateSummaryPreview()"
+                  class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:border-navy-800 focus:ring-2 focus:ring-navy-800/10" />
+              </div>
+              <div>
+                <label for="scheduleSelect" class="block text-sm font-extrabold text-navy-800 mb-1.5">4. 희망 수업 요일·시간대</label>
+                <select id="scheduleSelect" onchange="updateSummaryPreview()"
+                  class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm bg-white focus:outline-none focus:border-navy-800 focus:ring-2 focus:ring-navy-800/10">
+                  <option value="평일 오후 5시 이후 (주 2회)">평일 오후 5시 이후 (주 2회)</option>
+                  <option value="평일 저녁 + 주말 1회 조합">평일 저녁 + 주말 1회 조합</option>
+                  <option value="주말 집중 (토/일)">주말 집중 (토/일)</option>
+                  <option value="상담 후 일정 조율 희망">상담 후 일정 조율 희망</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Step 4: Contact & Memo -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="contactInput" class="block text-sm font-extrabold text-navy-800 mb-1.5">5. 연락받으실 번호</label>
+                <input type="tel" id="contactInput" placeholder="예: 010-1234-5678"
+                  oninput="updateSummaryPreview()"
+                  class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:border-navy-800 focus:ring-2 focus:ring-navy-800/10" />
+              </div>
+              <div>
+                <label for="applicantType" class="block text-sm font-extrabold text-navy-800 mb-1.5">신청자 구분</label>
+                <select id="applicantType" onchange="updateSummaryPreview()"
+                  class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm bg-white focus:outline-none focus:border-navy-800 focus:ring-2 focus:ring-navy-800/10">
+                  <option value="학부모님">학부모님 신청</option>
+                  <option value="학생 본인">학생 본인 신청</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="memoInput" class="block text-sm font-extrabold text-navy-800 mb-1.5">6. 현재 가장 고민되는 점 (선택)</label>
+              <textarea id="memoInput" rows="2" placeholder="예: 학원을 오래 다녔는데 성적이 그대로예요 / 기초가 너무 없어서 1:1로 차근차근 배우고 싶어요."
+                oninput="updateSummaryPreview()"
+                class="w-full px-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:border-navy-800 focus:ring-2 focus:ring-navy-800/10"></textarea>
+            </div>
+
+            <button type="submit"
+              class="w-full py-4 rounded-2xl bg-navy-800 hover:bg-navy-700 text-white font-extrabold text-base shadow-lg shadow-navy-800/20 transition-all active:scale-[0.99]">
+              시범수업 신청서 완성 & 복사하기
+            </button>
+          </form>
+        </div>
+
+        <!-- Right Summary Card Preview & One-Click Copy -->
+        <div class="lg:col-span-5 space-y-5">
+          <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-3xl p-6 sm:p-7">
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-extrabold text-mint-300 uppercase tracking-wider">AUTO-GENERATED SUMMARY</span>
+              <span class="px-2.5 py-1 rounded-lg bg-mint-500/20 text-mint-300 text-xs font-bold">카톡·문자 전송용</span>
+            </div>
+            <h3 class="text-lg font-extrabold text-white mb-2">실시간 상담 신청 요약 카드</h3>
+            <p class="text-xs text-slate-300 mb-4 leading-relaxed">
+              왼쪽 항목을 선택하면 아래 문의 양식이 자동으로 정리됩니다. 복사 버튼을 눌러 카카오톡이나 문자로 바로 보내주세요!
+            </p>
+
+            <!-- Copyable Box -->
+            <div class="bg-navy-900/90 border border-white/10 rounded-2xl p-4 mb-4">
+              <pre id="summaryOutput" class="whitespace-pre-wrap font-sans text-xs sm:text-sm text-slate-100 leading-relaxed"></pre>
+            </div>
+
+            <button type="button" onclick="copySummaryToClipboard()"
+              class="w-full py-3.5 px-5 rounded-2xl bg-mint-500 hover:bg-mint-600 text-navy-900 font-extrabold text-sm transition-all flex items-center justify-center gap-2 shadow-md">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3" />
+              </svg>
+              <span>신청 내용 한 번에 복사하기</span>
+            </button>
+
+            <a href="https://open.kakao.com/o/sQEKGH1i" target="_blank" rel="noopener noreferrer"
+              class="mt-3 w-full py-3.5 px-5 rounded-2xl bg-[#FEE500] hover:bg-[#FDD800] text-[#191919] font-extrabold text-sm transition-all flex items-center justify-center gap-2 shadow-md">
+              <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 3C6.48 3 2 6.58 2 11c0 2.83 1.85 5.31 4.64 6.72-.16.58-.59 2.13-.68 2.46-.11.41.15.41.32.3.13-.09 2.09-1.42 2.94-2 .58.08 1.18.12 1.78.12 5.52 0 10-3.58 10-8s-4.48-8-10-8z"/>
+              </svg>
+              <span>복사 후 카카오톡 오픈채팅으로 바로 전송하기</span>
+            </a>
+
+            <!-- Toast Notification Box (No alert()) -->
+            <div id="feedbackToast" class="hidden mt-4 p-3.5 rounded-2xl bg-mint-500/20 border border-mint-400/40 text-mint-200 text-xs sm:text-sm font-bold text-center">
+              ✔ 신청서 내용이 클립보드에 복사되었습니다! 카톡/문자에 붙여넣어 전송해 주세요.
+            </div>
+          </div>
+
+          <!-- Consultation Guarantee Box -->
+          <div class="bg-white/5 border border-white/10 rounded-3xl p-5 text-xs sm:text-sm text-slate-300 space-y-2">
+            <div class="font-extrabold text-white flex items-center gap-2">
+              <span class="text-gold-400">★</span> 시범수업 및 첫 상담 진행 안내
+            </div>
+            <p class="leading-relaxed">
+              첫 만남 시 학생의 최근 시험지 또는 풀던 문제집을 바탕으로 <strong class="text-white">현재 풀이 습관과 취약 단원을 정밀 진단</strong>한 뒤, 아이에게 딱 맞는 향후 학습 로드맵을 제안해 드립니다.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       7. FOOTER
+  ========================================================= -->
+  <footer class="bg-navy-900 text-slate-400 border-t border-white/10 py-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+      <div>
+        <div class="flex items-center justify-center sm:justify-start gap-2 mb-1">
+          <span class="text-lg font-extrabold text-white">맹호수학</span>
+          <span class="text-xs font-semibold text-mint-400">고려대학교 출신 1:1 맞춤 수학 과외</span>
+        </div>
+        <p class="text-xs text-slate-400">
+          중·고등 전 학년 내신 및 수능 집중 관리 · 노베이스 성적 역전부터 상위권 고난도 돌파까지
+        </p>
+      </div>
+      <div class="text-xs text-slate-500">
+        © 2027 맹호수학 (Maengho Math). All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       INTERACTIVE JAVASCRIPT (Level Tabs & Form Summary / Copy)
+  ========================================================= -->
+  <script>
+    // Curriculum Data for Interactive Level Tabs
+    const curriculumData = {
+      nobase: {
+        badge: "추천 대상: 이전 수학 기초가 부족하거나 학교 진도 내용이 어려운 학생",
+        title: "노베이스 · 기초 확립반: “수학의 뼈대를 다시 세우는 단계별 밀착 케어”",
+        part1Heading: "빈틈없는 핵심 개념 이해 & 백지 복습",
+        part1Desc: "공식을 무작정 외우지 않고 왜 그런 식이 나오는지 직관적으로 이해시킨 뒤, 학생이 직접 설명하게 하여 개념 구멍을 막습니다.",
+        part1Points: [
+          "✓ 이전 수업 복습 테스트 및 숙제 오답 점검",
+          "✓ 필수 기초 개념 도식화 및 직관적 원리 설명"
+        ],
+        part2Heading: "혼자 푸는 힘 기르기 & 대표 유형 훈련",
+        part2Desc: "문제에서 주어진 조건을 어떻게 해석하고 첫 줄을 시작해야 하는지 1:1로 교정하며, 스스로 끝까지 답을 내는 성공 경험을 쌓습니다.",
+        part2Points: [
+          "✓ 교과서·기본 유형서 핵심 문항 1:1 풀이 교정",
+          "✓ 혼자 풀 때 막히는 사고 구간 즉시 코칭"
+        ],
+        plusDesc: "수업이 끝난 뒤에도 학습 흐름이 끊기지 않도록 개인별 맞춤 과제를 부여하고, 혼자 풀다 막히는 문제는 카톡으로 즉시 피드백합니다.",
+        plusPoints: [
+          "✓ 24시간 카톡 질의응답 및 손글씨 풀이 첨삭",
+          "✓ 매일 소량이라도 꾸준히 푸는 공부 루틴 관리"
+        ]
+      },
+      middle: {
+        badge: "추천 대상: 기본 문제는 풀지만 응용·서술형에서 점수가 깎이는 중위권 학생",
+        title: "중위권 도약 · 내신 집중반: “아는 문제를 절대 틀리지 않는 실전 완성”",
+        part1Heading: "개념 간 연결 고리 정리 & 함정 포인트 점검",
+        part1Desc: "단원별 핵심 개념이 실제 시험 문제에서 어떤 형태로 변형되어 출제되는지 정리하고, 자주 실수하는 개념 오개념을 바로잡습니다.",
+        part1Points: [
+          "✓ 단원 핵심 개념 구조화 및 빈출 함정 정리",
+          "✓ 서술형 감점 방지용 논리적 풀이 쓰기 훈련"
+        ],
+        part2Heading: "유형별 문제 접근법 & 시간 단축 실전 훈련",
+        part2Desc: "낯선 응용 문제를 만났을 때 조건을 쪼개어 발상을 떠올리는 훈련을 집중적으로 진행하며 내신 1~2등급 도약 발판을 만듭니다.",
+        part2Points: [
+          "✓ 시중 심화 유형서 및 학교별 내신 기출 분석",
+          "✓ 시간 제한 실전 테스트로 시험장 긴장감 대비"
+        ],
+        plusDesc: "시험 3~4주 전부터는 학교별 기출 스타일에 맞춘 직전 대비 자료를 제공하고, 카톡으로 오답 풀이를 상시 점검합니다.",
+        plusPoints: [
+          "✓ 학교별 내신 기출 변형 문항 집중 피드백",
+          "✓ 틀린 문제 유사 문항 재출제로 약점 완벽 보완"
+        ]
+      },
+      top: {
+        badge: "추천 대상: 내신 1등급 및 모의고사 킬러·준킬러 문항 돌파를 목표로 하는 학생",
+        title: "상위권 · 고난도 돌파반: “고난도 문항을 꿰뚫는 필연적 사고 훈련”",
+        part1Heading: "심화 개념 확장 & 출제자 의도 분석",
+        part1Desc: "교과 개념의 본질을 깊이 파고들어 여러 단원이 결합된 복합 문항에서도 흔들리지 않는 탄탄한 사고의 틀을 구축합니다.",
+        part1Points: [
+          "✓ 고난도 문항에 쓰이는 핵심 도구 및 발상 정리",
+          "✓ 풀이 시간을 절반으로 줄이는 효율적 접근 비교"
+        ],
+        part2Heading: "준킬러·킬러 문항 집중 공략 & 1:1 사고 교정",
+        part2Desc: "평가원·교육청 고난도 기출과 내신 1등급 변별력 문항을 다루며, 막히는 지점에서 어떤 조건을 다시 봐야 하는지 정밀 코칭합니다.",
+        part2Points: [
+          "✓ 최신 수능·모의고사 킬러 및 내신 고난도 집중 풀이",
+          "✓ 풀이가 길어지는 비효율적 습관 즉시 교정"
+        ],
+        plusDesc: "고난도 문항을 스스로 고민해 본 흔적을 카톡으로 공유하면, 정답 여부뿐 아니라 더 나은 풀이 발상까지 1:1로 첨삭합니다.",
+        plusPoints: [
+          "✓ 킬러 문항 다각도 풀이법 카톡 심층 피드백",
+          "✓ 실전 모의고사 운영 전략 및 멘탈 관리"
+        ]
+      }
+    };
+
+    function selectLevel(levelKey) {
+      const data = curriculumData[levelKey];
+      if (!data) return;
+
+      // Update Tab Styles
+      document.querySelectorAll('.level-tab').forEach(btn => {
+        btn.className = "level-tab px-5 py-3 rounded-2xl text-sm font-extrabold transition-all bg-white text-slate-600 border border-slate-200 hover:border-navy-800";
+      });
+      const activeBtn = document.getElementById(`tab-${levelKey}`);
+      if (activeBtn) {
+        activeBtn.className = "level-tab px-5 py-3 rounded-2xl text-sm font-extrabold transition-all bg-navy-800 text-white shadow-md";
+      }
+
+      // Update Content
+      document.getElementById('level-badge').textContent = data.badge;
+      document.getElementById('level-title').textContent = data.title;
+      document.getElementById('part1-heading').textContent = data.part1Heading;
+      document.getElementById('part1-desc').textContent = data.part1Desc;
+      document.getElementById('part1-points').innerHTML = data.part1Points.map(item => `<div>${item}</div>`).join('');
+
+      document.getElementById('part2-heading').textContent = data.part2Heading;
+      document.getElementById('part2-desc').textContent = data.part2Desc;
+      document.getElementById('part2-points').innerHTML = data.part2Points.map(item => `<div>${item}</div>`).join('');
+
+      document.getElementById('plus-desc').textContent = data.plusDesc;
+      document.getElementById('plus-points').innerHTML = data.plusPoints.map(item => `<div>${item}</div>`).join('');
+    }
+
+    // Live Summary Card Generator
+    function updateSummaryPreview() {
+      const gradeEl = document.querySelector('input[name="grade"]:checked');
+      const levelEl = document.querySelector('input[name="level"]:checked');
+      const region = document.getElementById('regionInput').value.trim() || "미입력 (상담 시 안내)";
+      const schedule = document.getElementById('scheduleSelect').value;
+      const contact = document.getElementById('contactInput').value.trim() || "미입력";
+      const applicant = document.getElementById('applicantType').value;
+      const memo = document.getElementById('memoInput').value.trim() || "1:1 취약점 진단 및 시범수업 희망";
+
+      const grade = gradeEl ? gradeEl.value : "고등학교 2학년";
+      const level = levelEl ? levelEl.value : "노베이스 · 기초 개념부터 차근차근 필요";
+
+      const formattedText = `[맹호수학 1:1 맞춤 과외 상담 신청서]
+• 신청자 구분: ${applicant}
+• 학생 학년: ${grade}
+• 현재 학습 상태: ${level}
+• 희망 지역: ${region}
+• 희망 수업 시간: ${schedule}
+• 연락처: ${contact}
+• 상담 메모: ${memo}`;
+
+      document.getElementById('summaryOutput').textContent = formattedText;
+    }
+
+    // Copy to Clipboard using document.execCommand('copy') for iframe compatibility
+    function copySummaryToClipboard() {
+      const textToCopy = document.getElementById('summaryOutput').textContent;
+      const tempTextArea = document.createElement('textarea');
+      tempTextArea.value = textToCopy;
+      tempTextArea.style.position = 'fixed';
+      tempTextArea.style.left = '-9999px';
+      document.body.appendChild(tempTextArea);
+      tempTextArea.select();
+
+      try {
+        document.execCommand('copy');
+        showToast("✔ 신청서 내용이 클립보드에 복사되었습니다! 카톡/문자에 붙여넣어 전송해 주세요.");
+      } catch (err) {
+        showToast("복사에 실패했습니다. 위 박스의 텍스트를 직접 선택해 복사해 주세요.");
+      } finally {
+        document.body.removeChild(tempTextArea);
+      }
+    }
+
+    function handleFormSubmit(event) {
+      event.preventDefault();
+      updateSummaryPreview();
+      copySummaryToClipboard();
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById('feedbackToast');
+      toast.textContent = message;
+      toast.classList.remove('hidden');
+      setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 4500);
+    }
+
+    // Initialize summary preview on load
+    window.addEventListener('DOMContentLoaded', () => {
+      updateSummaryPreview();
+    });
+  </script>
+</body>
+</html>
